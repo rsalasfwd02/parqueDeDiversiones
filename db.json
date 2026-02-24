@@ -1,0 +1,108 @@
+{
+  "atracciones": [
+    {
+      "id": 1,
+      "nombre": "Montaña Rusa X-Treme",
+      "categoria": "extrema",
+      "estado": "activa",
+      "alturaMinima": 140,
+      "tiempoEspera": 45,
+      "imagen": "https://images.unsplash.com/photo-1513889959010-65341817329a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 2,
+      "nombre": "Carrusel ",
+      "categoria": "infantil",
+      "estado": "activa",
+      "alturaMinima": 0,
+      "tiempoEspera": 10,
+      "imagen": "https://images.unsplash.com/photo-1533422902779-afd35882ad24?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 3,
+      "nombre": "Bumeran",
+      "categoria": "extrema",
+      "estado": "activa",
+      "alturaMinima": 145,
+      "tiempoEspera": 30,
+      "imagen": "https://images.unsplash.com/photo-1603113021572-da7653606992?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 1771968920559,
+      "nombre": "Bocaraca",
+      "categoria": "extrema",
+      "estado": "activa",
+      "alturaMinima": 140,
+      "tiempoEspera": 10
+    },
+    {
+      "id": 1771968944707,
+      "nombre": "Torbellino",
+      "categoria": "familiar",
+      "estado": "activa",
+      "alturaMinima": 120,
+      "tiempoEspera": 20
+    }
+  ],
+  "boletos": [
+    {
+      "id": "niños",
+      "nombre": "Boleto Niños",
+      "precio": 10,
+      "descripcion": "Menores de 12 años"
+    },
+    {
+      "id": "adultos",
+      "nombre": "Boleto Adultos",
+      "precio": 17,
+      "descripcion": "Acceso general para mayores de 12 años"
+    },
+    {
+      "id": "vip",
+      "nombre": "Boleto VIP",
+      "precio": 30,
+      "descripcion": "Incluye camiseta oficial, comida gratis y refrescos ilimitados"
+    }
+  ],
+  "ventas": [
+    {
+      "id": 1771968068448,
+      "cliente": "Ronny",
+      "items": {
+        "vip": 1,
+        "adultos": 1
+      },
+      "total": 47,
+      "timestamp": "2026-02-24T21:21:08.362Z"
+    },
+    {
+      "id": 1771968158886,
+      "cliente": "Andy",
+      "items": {
+        "vip": 1,
+        "adultos": 1
+      },
+      "total": 47,
+      "timestamp": "2026-02-24T21:22:38.812Z"
+    },
+    {
+      "id": 1771968235138,
+      "cliente": "stay",
+      "items": {
+        "vip": 4,
+        "adultos": 3
+      },
+      "total": 171,
+      "timestamp": "2026-02-24T21:23:55.133Z"
+    },
+    {
+      "id": 1771969638116,
+      "cliente": "Andy",
+      "items": {
+        "vip": 3
+      },
+      "total": 90,
+      "timestamp": "2026-02-24T21:47:18.111Z"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido | Parque Diversiones</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <div class="bg-slider">
+        <div class="slide active"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+    </div>
+
+    <div class="login-container">
+        <header style="border-bottom: none; margin-bottom: 2rem; justify-content: center; width: 100%;">
+            <a href="/" class="logo-container" style="flex-direction: column; text-align: center;">
+                <img src="../assets/logo.svg" alt="Parque Diversiones Logo" class="logo-img" style="height: 100px;">
+                <h1 style="margin: 0; font-size: 2.5rem;">Parque Diversiones</h1>
+            </a>
+        </header>
+
+        <div class="role-selection">
+            <div class="role-card" id="clientCard">
+                <div class="role-icon">👤</div>
+                <h2>Cliente</h2>
+                <p>Explora nuestras atracciones y tiempos de espera.</p>
+                <button class="btn btn-primary" style="width: 100%; justify-content: center;">Entrar como
+                    Cliente</button>
+            </div>
+
+            <div class="role-card" id="adminCard">
+                <div class="role-icon">🔐</div>
+                <h2>Administrador</h2>
+                <p>Gestiona atracciones, estados y configuraciones.</p>
+                <button class="btn btn-outline" style="width: 100%; justify-content: center;">Entrar como
+                    Admin</button>
+            </div>
+        </div>
+
+        <!-- Admin Code Form (Hidden by default) -->
+        <div id="adminForm" class="admin-login-form" style="display: none;">
+            <h3>Acceso Administrativo</h3>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Introduce el código de seguridad</p>
+            <form id="accessForm">
+                <div class="form-group">
+                    <input type="password" id="adminCode" placeholder="Código de acceso" required autofocus>
+                </div>
+                <div class="modal-actions" style="margin-top: 1rem;">
+                    <button type="button" class="btn btn-outline" id="backBtn">Volver</button>
+                    <button type="submit" class="btn btn-primary">Validar</button>
+                </div>
+                <p id="errorMsg" style="color: var(--danger); font-size: 0.8rem; margin-top: 1rem; display: none;">
+                    Código incorrecto. Inténtalo de nuevo.</p>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/login.js"></script>
+</body>
+
+</html>

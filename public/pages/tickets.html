@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprar Boletos | Parque Diversiones</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <div class="bg-slider">
+        <div class="slide active"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+    </div>
+    <div class="container">
+        <header>
+            <a href="/" class="logo-container">
+                <img src="../assets/logo.svg" alt="Parque Diversiones Logo" class="logo-img">
+                <h1 style="margin: 0;">Parque Diversiones</h1>
+            </a>
+            <div style="display: flex; gap: 1rem;">
+                <a href="/" class="btn btn-outline" style="text-decoration: none;">
+                    <span>🏠 Volver al Inicio</span>
+                </a>
+                <button class="btn btn-outline" id="logoutBtn">
+                    <span>Cerrar Sesión</span>
+                </button>
+            </div>
+        </header>
+
+        <section class="tickets-section">
+            <div class="section-header">
+                <h2>Comprar Boletos</h2>
+                <p>Elige tu mejor opción y vive la magia del parque</p>
+            </div>
+
+            <div class="customer-name-group" style="margin-bottom: 2rem;">
+                <label for="clienteNombre"
+                    style="display: block; margin-bottom: 0.5rem; color: var(--accent); font-weight: 600;">Nombre del
+                    Cliente</label>
+                <input type="text" id="clienteNombre" placeholder="Ingresa tu nombre completo"
+                    style="width: 100%; padding: 1rem; border-radius: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--text); font-family: inherit; outline: none; transition: border-color 0.3s;">
+            </div>
+
+            <div id="ticketsContainer" class="tickets-grid">
+                <!-- Tickets will be loaded here -->
+            </div>
+            <div class="purchase-action">
+                <div class="total-display">
+                    <span>Total a Pagar:</span>
+                    <span id="purchaseTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary" id="confirmPurchaseBtn" disabled>
+                    <span>Confirmar Compra</span>
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content" style="text-align: center; padding: 3rem;">
+            <div style="font-size: 5rem; margin-bottom: 1rem;">✅</div>
+            <h2>¡Compra Exitosa!</h2>
+            <p style="color: var(--text-muted); margin: 1.5rem 0;">Tus boletos han sido generados. ¡Disfruta del parque!
+            </p>
+            <button class="btn btn-primary" id="closeSuccessBtn" style="margin: 0 auto;">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="../js/tickets.js"></script>
+</body>
+
+</html>
